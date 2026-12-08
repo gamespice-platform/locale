@@ -4,15 +4,20 @@ Translates a game's text into the player's language. It reads the same files, me
 
 gs-locale is a [GameSpice](https://gamespice.net) addon under the MIT licence, built with Claude Code. Run `examples/locale_selftest.tscn` headless to test it. The games in [Zee's Games](https://zeesgames.com) run on live servers on the same addons, so this one is used outside the test scene too.
 
-## Features
+## What it does
 
 - Messages use the ICU format: names, numbers, choices and plurals in one message. Plurals follow each language's real rules (Russian by last digits, French puts 0 with 1, Japanese has one form).
 - Numbers are grouped the way the reader expects: `12,500` in English, `12.500` in German, `12 500` in French.
 - A label is never blank. A missing translation falls back from `de-AT` to `de`, then to the default language, then shows the key itself so it is easy to find.
 
-## Install
+## Install / Getting started
 
 You need [Godot 4.7](https://godotengine.org/download). [GameSpice Bootstrap](https://github.com/gamespice-platform/bootstrap) clones every project and links the addons for you.
+
+```bash
+git clone https://github.com/gamespice-platform/locale
+cp -r locale/addons/gs_locale your-project/addons/   # then enable the plugin
+```
 
 By hand: copy `addons/gs_locale/` and [GameSpice Core](https://github.com/gamespice-platform/core)'s `addons/gs_core/` into your project and enable gs-locale in **Project > Project Settings > Plugins**. gs-core is the only dependency.
 
@@ -97,6 +102,11 @@ The following games carry it in their addons folder:
 - [Smash Copter](https://zeesgames.com/smash-copter) - its UI text goes through it (`sc_text.gd`)
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/design.md`](docs/design.md): GameSpice Locale design.
+- [`docs/history.md`](docs/history.md): GameSpice Locale history.
 
 ## Status
 
