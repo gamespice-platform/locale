@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameSpice Locale history
 
 What building it found. The rules these left are in [CLAUDE.md](../CLAUDE.md) and [design.md](design.md).

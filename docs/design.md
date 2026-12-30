@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # GameSpice Locale design
 
 Why the addon exists and the decisions behind it. The one-line rules are in [CLAUDE.md](../CLAUDE.md).
