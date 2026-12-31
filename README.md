@@ -2,6 +2,8 @@
 
 Translates a game's text into the player's language. It reads the same files, message format and keys as the TMC website, so when the website refuses something (a full party, say), the game can show the website's own message in any language the website has, with nothing to keep in sync.
 
+Requires Godot 4.7+.
+
 gs-locale is a [GameSpice](https://gamespice.net) addon under the MIT licence, built with Claude Code. Run `examples/locale_selftest.tscn` headless to test it. The games in [Zee's Games](https://zeesgames.com) run on live servers on the same addons, so this one is used outside the test scene too.
 
 ## What it does
@@ -12,7 +14,7 @@ gs-locale is a [GameSpice](https://gamespice.net) addon under the MIT licence, b
 
 ## Install / Getting started
 
-You need [Godot 4.7](https://godotengine.org/download). [GameSpice Bootstrap](https://github.com/gamespice-platform/bootstrap) clones every project and links the addons for you.
+You need [Godot 4.7+](https://godotengine.org/download). [GameSpice Bootstrap](https://github.com/gamespice-platform/bootstrap) clones every project and links the addons for you.
 
 ```bash
 git clone https://github.com/gamespice-platform/locale
